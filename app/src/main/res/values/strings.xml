@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">WellnessApp_Talia</string>
+    <string name="meditation_description">Meditation\n
+        Meditation offers significant,\n
+        science-backed benefits for both mental and physical health by:\n
+reducing stress,\n
+        anxiety,\n
+        and depression.\n
+        Regular practice enhances focus,\n
+        memory, and emotional regulation while improving sleep quality.\n
+        Physically, it can lower blood pressure,\n
+        boost the immune system, and reduce chronic pain
+    </string>
+    <string name="hydration_description">Hydration\n
+    steps on how to hydrate proper:\n
+    Drink water first thing in the morning\n
+. Sip consistently throughout the day (don’t chug)\n
+. Watch your body signs (thirst, urine color)\n
+. Drink more when active or in heat\n
+. Eat meals-rich foods\n
+. Replace electrolytes if sweating a lot\n
+. Limit too much caffeine/alcohol\n
+. Keep water nearby\n
+. Aim ~2–3 liters daily (adjust as needed)\n
+. Avoid overdrinking</string>
+    <string name="exercise_description">Benefits of doing exercise:\n
+        Regular exercise provides extensive physical and mental health benefits,\n
+        including reducing the risk of major illnesses (heart disease, stroke, diabetes)by up to 30%,\n
+        aiding in weight management,\n
+        and lowering blood pressure.\n
+        It also boosts energy,\n
+        enhances sleep quality,\n
+        improves mood, \n
+        strengthens muscles,\n
+        and promotes healthy aging
+    </string>
+    <string name="daily_description">Affirmations:\n
+       1. My body is strong, capable, and deserving of care.\n
+       2. I make choices today that support my health and energy.\n
+       3. I listen to my body and give it what it needs.\n
+        4.Ever day, I am becoming healthier in mind and body.\n
+       5. I am patient with myself as I build healthy habits that last.
+    </string>
+</resources>
